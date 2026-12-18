@@ -79,15 +79,6 @@
   <img src="https://streak-stats.demolab.com?user=ashmi2203&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-summary-cards.vercel.app/api/cards/profile-details?username=ashmi2203&theme=tokyonight" alt="Profile Details" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-summary-cards.vercel.app/api/cards/most-commit-language?username=ashmi2203&theme=tokyonight" alt="Most Commit Language" />
-  <img src="https://github-readme-summary-cards.vercel.app/api/cards/stats?username=ashmi2203&theme=tokyonight" alt="GitHub Stats" />
-</div>
-
 ## 🤝 Connect With Me
 
 <p align="left">

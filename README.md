@@ -76,15 +76,17 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ashmi2203&show_icons=true&theme=pastel" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashmi2203&layout=compact&theme=pastel" height="165" />
+  <img src="https://streak-stats.demolab.com?user=ashmi2203&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=ashmi2203&theme=pastel" />
+  <img src="https://github-readme-summary-cards.vercel.app/api/cards/profile-details?username=ashmi2203&theme=tokyonight" alt="Profile Details" />
 </div>
 
----
+<div align="center">
+  <img src="https://github-readme-summary-cards.vercel.app/api/cards/most-commit-language?username=ashmi2203&theme=tokyonight" alt="Most Commit Language" />
+  <img src="https://github-readme-summary-cards.vercel.app/api/cards/stats?username=ashmi2203&theme=tokyonight" alt="GitHub Stats" />
+</div>
 
 ## 🤝 Connect With Me
 
